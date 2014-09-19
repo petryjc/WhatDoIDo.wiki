@@ -2,9 +2,17 @@
 * JD said he would send us a rough schedule of due dates/deliverables for the project that Raytheon will want. He will send examples of the documentation submitted by previous senior project teams for us to reference.
 * With regards to the first meet-up with our team at Raytheon, JD told us they will likely be free from 10 to 12 on 9/18 or 12 to 2 on 9/19. Once Jack and Gabe get back from Sweden we will figure out which time is best and let JD know ASAP.
 * When we asked about Raytheon's preferences for using Objective C or Swift to make the application, JD said that it doesn't make a difference to them. He suggested we do an analysis of the two and mention the tradeoffs that might be involved in our design documents.
+* Sent JD a list of design questions that he said he would look at with other members of his team and send us responses to by the next meeting.
 
 ### Meeting with Sriram 9/12
 * Sriram asked us to put our past and future meeting minutes up on the wiki - and here they are!
 * Problem statement due next week (9/19) which includes a list of features and a rough idea of the architecture of the system. The feature list should include descriptions of the features, their priorities, the associated risk level, and the sprints we expect to start and finish each in.
 * By the next meeting we should have done some experimenting with Swift and created some simple applications to prove we are able to use Swift in some capacity.
 * We need to let JD know that the problem statement is due soon and that we need details on their ideas of features for the system. Additionally we need to ask about if Raytheon can provide us any iOS devices for testing the app. (As of the evening of 9/12 we have sent emails on both of these topics)
+
+### Client Meeting 9/18
+* When asked whether the app should be self-contained or connect to a service architecture, JD said it was up to us. At this point we think it will be best to implement a back end for the app so that a user will be able to use the app across devices.
+* Briefly discussed the answers that JD sent us back in response to the design questions.
+* Decided to meet in person at Raytheon on Monday 9/22 at 8 AM
+* * Will need to bring drivers' licenses or passports to be admitted
+* JD mentioned that he was still looking into getting iOS devices for us to test the app on.
