@@ -14,5 +14,21 @@
 * When asked whether the app should be self-contained or connect to a service architecture, JD said it was up to us. At this point we think it will be best to implement a back end for the app so that a user will be able to use the app across devices.
 * Briefly discussed the answers that JD sent us back in response to the design questions.
 * Decided to meet in person at Raytheon on Monday 9/22 at 8 AM
-* * Will need to bring drivers' licenses or passports to be admitted
+* - Will need to bring drivers' licenses or passports to be admitted
 * JD mentioned that he was still looking into getting iOS devices for us to test the app on.
+
+### Meeting with Sriram 9/19
+* Sriram looked over our design documents to this point. Said the block diagram looked fine for an initial draft and gave some brief comments on the problem statement.
+* He asked for more detail on Trello cards.
+* He asked for a first draft of an ER Diagram for the database.
+* He suggested breaking into front- and back-end teams after working closely for the first few sprints.
+* He suggested asking JD which 3rd-party API's would be acceptable to use, e.g. Google maps, [WAZE](https://www.waze.com)
+* He suggested keeping the back-end as generic as possible to allow for eventual abstraction to other systems, e.g. Android
+* He mentioned looking into
+
+### Client Meeting 9/25
+* We now have a basic back-end up an running on a vm. Can be accessed via whatdoido.csse.rose-hulman.edu
+* We now have a skeletal front-end consisting of a mocked login page and several empty tabs.
+* Added JD to the Trello board - he suggested beginning to flesh out our backlog by adding details to the items on the board and assigning story points.
+
+### Meeting with Sriram 9/26
