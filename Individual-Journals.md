@@ -2,7 +2,7 @@
 
 [Gabe Glenn](https://github.com/petryjc/WhatDoIDo/wiki/Individual-Journals)
 
-[Ben Paul](https://github.com/petryjc/WhatDoIDo/wiki/Individual-Journals)
+[Ben Paul](https://docs.google.com/document/d/1HfbcG1uKWCG_Ayro8Au6uCtPJ2A123h9l2Zh7gZm0n4/edit?usp=sharing)
 
 [Jack Petry](https://github.com/petryjc/WhatDoIDo/wiki/Individual-Journals)
 
