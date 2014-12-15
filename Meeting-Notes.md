@@ -1,3 +1,12 @@
+### Meeting with Steve 12/15
+* Haven't been able to meet with JD or as an entire team.
+* Front end has been blocked by back end being in Sweden, also didn't want to go forward without JD's input.
+* Don't be a hero over break, but do get something done.
+* Plans for this week:
+* * Gabe working on figuring out driving.
+* * Ben working on spanning events.
+* * Jack working on calendar.
+
 ### Meeting with Steve 12/8
 * Major priorities for this term are usability and aesthetics, ensuring that the app is functional and usable on a phone.
 * We should write more use cases for planned functionality and ask JD for priorities on them.
