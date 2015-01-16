@@ -6,4 +6,4 @@
 
 [Jack Petry](https://docs.google.com/document/d/1wSAtbw-ddO20bUYObg5jnxgYzha-UOZ4jgoF3L_b65w/edit)
 
-[Peter Savkovich](https://github.com/petryjc/WhatDoIDo/wiki/Individual-Journals)
+[Peter Savkovich](https://docs.google.com/document/d/11yn7Br7QFlG-ctEdN2lUpfTc1p0F1vcUkaFy6dMKhys/edit?usp=sharing)
